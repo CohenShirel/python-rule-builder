@@ -1,0 +1,9 @@
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+alembic
+aio-pika
+structlog
+option
+pytest
